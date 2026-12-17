@@ -1,5 +1,5 @@
 # Hi, I'm Oumaima 👋
-ENSIAS student in Rabat, building toward AI inference and serving engineering.
+Software and AI Engineer, building toward AI inference and serving engineering.
 
 **Currently working on**
 - LLM serving with vLLM: gateway, metrics, benchmarks (llm-serving-lab)
